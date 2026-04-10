@@ -59,7 +59,7 @@ const Table = () => {
           {paginated.length > 0 ? (
             paginated.map((item, i) => (
               <tr key={i}>
-                <td>{item.name || "N/A"}</td>
+                <td>{item.user_id || "N/A"}</td>
                 <td>{item.service_name || "N/A"}</td>
                 <td>{item.date || "N/A"}</td>
                 <td>{item.profit || "N/A"}</td>
