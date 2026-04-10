@@ -1,0 +1,12 @@
+// components/StatsCard.jsx
+import './index.css'
+const StatsCard = ({ title, value }) => {
+  return (
+    <div className="stat-card">
+      <p className="stat-title">{title}</p>
+      <h2 className="stat-value">{value}</h2>
+    </div>
+  );
+};
+
+export default StatsCard;
