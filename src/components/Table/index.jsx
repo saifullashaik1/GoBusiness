@@ -18,10 +18,8 @@ const Table = () => {
 
   // 🔥 Filter
   const filtered = data.filter(item =>
-    (item.name || "")
-      .toLowerCase()
-      .includes(search.toLowerCase())
-  );
+  item.service_name?.toLowerCase().includes(search.toLowerCase())
+);
 
   // 🔥 Pagination
   const start = (page - 1) * itemsPerPage;
@@ -50,7 +48,7 @@ const Table = () => {
       <table>
         <thead>
           <tr>
-            <th>Name</th>
+            <th>Id</th>
             <th>Service Name</th>
             <th>Date</th>
             <th>Profit</th>
